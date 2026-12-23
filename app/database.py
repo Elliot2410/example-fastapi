@@ -21,16 +21,3 @@ def get_db():
         yield db
     finally:
         db.close()
-
-
-#while True:
-#    try:
-#        conn = psycopg2.connect(host = 'localhost', database = 'fastapi', user = 'elliot', 
-#        password = 'E200504ml.lr', cursor_factory=RealDictCursor)
-#        cursor = conn.cursor()
-#        print("Database connection was succesfull!")
-#        break
-#    except Exception as error:
-#        print("Connection to database failed")
-#        print("Error: ", error)
-#        time.sleep(2)
